@@ -409,10 +409,10 @@ class SudokuSolver:
         start_time = time.time()
         solved_board = self.solve_with_genetic_algorithm(
             puzzle,
-            pop_size=190,
-            max_generations=5000,
-            elite_size=100,
-            mutation_rate=1
+            pop_size=300,
+            max_generations=3000,
+            elite_size=30,
+            mutation_rate=0.4
         )
         end_time = time.time()
 
